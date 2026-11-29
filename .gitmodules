@@ -1,7 +1,6 @@
 [submodule "Frontend"]
 	path = Frontend
-	url = git@github.com:SQLutions-FATEC/API-4-Semestre-Frontend.git
-
+	url = git@github.com:gabrielvascf/fatec-api-bd-4-frontend.git
 [submodule "Backend"]
 	path = Backend
-	url = git@github.com:SQLutions-FATEC/API-4-Semestre-Backend.git
+	url = git@github.com:gabrielvascf/fatec-api-bd-4-backend.git
